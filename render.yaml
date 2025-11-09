@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: specconnect
+    env: docker
+    plan: free
+    region: frankfurt
+    buildCommand: ""
+    startCommand: ""
+
+databases:
+  - name: specconnect-db
+    plan: free
